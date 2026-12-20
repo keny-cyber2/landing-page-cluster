@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://oddyjhons-cyber.github.io/cluster-2/sitemap.xml
